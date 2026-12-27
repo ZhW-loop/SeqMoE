@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Decoding throughput of SeqMoE and vLLM</title>
+<desc id="d">Qwen3-30B-A3B-Thinking-2507-FP8: vLLM, full load 120 tokens/s, SeqMoE, 45% 110 tokens/s, SeqMoE, 35% 90 tokens/s, SeqMoE, 25% 65 tokens/s. GPT-OSS-120B (MXFP4): vLLM, full load 175 tokens/s, SeqMoE, 45% 140 tokens/s, SeqMoE, 35% 120 tokens/s, SeqMoE, 25% 100 tokens/s.</desc>
+<text x="0" y="16" font-size="13" fill="#9198a1">Decoding Throughput in Tokens/s</text>
+<path stroke="#3d444d" d="M0 28.5H840"/>
+<text x="0" y="60" font-size="15" font-weight="600" fill="#f0f6fc">Qwen3-30B-A3B-Thinking-2507-FP8</text>
+<text x="0" y="80" font-size="12" fill="#9198a1">SeqMoE: 1 × RTX 4090  ·  vLLM: 2 × RTX 4090</text>
+<text x="102" y="113" font-size="13" text-anchor="end" fill="#f0f6fc">vLLM, full load</text>
+<path fill="#6e7681" d="M112 98H272.6a4 4 0 0 1 4 4V116a4 4 0 0 1 -4 4H112Z"/>
+<text x="284.6" y="114" font-size="14" font-weight="600" fill="#f0f6fc">120</text>
+<text x="102" y="147" font-size="13" text-anchor="end" fill="#f0f6fc">SeqMoE, 45%</text>
+<path fill="#f5623a" d="M112 132H258.9a4 4 0 0 1 4 4V150a4 4 0 0 1 -4 4H112Z"/>
+<text x="270.9" y="148" font-size="14" font-weight="600" fill="#f0f6fc">110</text>
+<text x="102" y="181" font-size="13" text-anchor="end" fill="#f0f6fc">SeqMoE, 35%</text>
+<path fill="#f5623a" d="M112 166H231.4a4 4 0 0 1 4 4V184a4 4 0 0 1 -4 4H112Z"/>
+<text x="243.4" y="182" font-size="14" font-weight="600" fill="#f0f6fc">90</text>
+<text x="102" y="215" font-size="13" text-anchor="end" fill="#f0f6fc">SeqMoE, 25%</text>
+<path fill="#f5623a" d="M112 200H197.1a4 4 0 0 1 4 4V218a4 4 0 0 1 -4 4H112Z"/>
+<text x="209.1" y="216" font-size="14" font-weight="600" fill="#f0f6fc">65</text>
+<path stroke="#3d444d" d="M111.5 92V228"/>
+<text x="436" y="60" font-size="15" font-weight="600" fill="#f0f6fc">GPT-OSS-120B (MXFP4)</text>
+<text x="436" y="80" font-size="12" fill="#9198a1">SeqMoE and vLLM: 1 × RTX PRO 6000 Blackwell</text>
+<text x="538" y="113" font-size="13" text-anchor="end" fill="#f0f6fc">vLLM, full load</text>
+<path fill="#6e7681" d="M548 98H784.0a4 4 0 0 1 4 4V116a4 4 0 0 1 -4 4H548Z"/>
+<text x="796.0" y="114" font-size="14" font-weight="600" fill="#f0f6fc">175</text>
+<text x="538" y="147" font-size="13" text-anchor="end" fill="#f0f6fc">SeqMoE, 45%</text>
+<path fill="#f5623a" d="M548 132H736.0a4 4 0 0 1 4 4V150a4 4 0 0 1 -4 4H548Z"/>
+<text x="748.0" y="148" font-size="14" font-weight="600" fill="#f0f6fc">140</text>
+<text x="538" y="181" font-size="13" text-anchor="end" fill="#f0f6fc">SeqMoE, 35%</text>
+<path fill="#f5623a" d="M548 166H708.6a4 4 0 0 1 4 4V184a4 4 0 0 1 -4 4H548Z"/>
+<text x="720.6" y="182" font-size="14" font-weight="600" fill="#f0f6fc">120</text>
+<text x="538" y="215" font-size="13" text-anchor="end" fill="#f0f6fc">SeqMoE, 25%</text>
+<path fill="#f5623a" d="M548 200H681.1a4 4 0 0 1 4 4V218a4 4 0 0 1 -4 4H548Z"/>
+<text x="693.1" y="216" font-size="14" font-weight="600" fill="#f0f6fc">100</text>
+<path stroke="#3d444d" d="M547.5 92V228"/>
+</svg>

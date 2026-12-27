@@ -1,0 +1,40 @@
+# Models, predictors, datasets and run logs
+# (no trailing slash, so that symlinked directories are ignored too)
+/llm_models
+/checkpoints
+/dataset
+/log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Packaging and native builds
+/build/
+/dist/
+*.egg-info/
+*.egg
+*.whl
+*.so
+*.o
+
+# Virtual environments and local secrets
+.venv/
+venv/
+.env
+
+# Profiling
+*.nsys-rep
+*.qdstrm
+*.prof
+
+# Editors, tools and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

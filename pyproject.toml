@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seqmoe"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+[project.scripts]
+seqmoe = "seqmoe.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["seqmoe*"]
+
+[tool.setuptools.package-data]
+"seqmoe.inference.kernel" = ["configs/*.json"]
+
+[tool.pytest.ini_options]
+markers = ["gpu", "slow"]

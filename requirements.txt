@@ -1,0 +1,21 @@
+# CUDA-specific packages are installed by install.sh: torch 2.11.0, vllm 0.25.0, torchcodec,
+# mamba-ssm and causal-conv1d 1.7.0.
+
+# Model definitions and generation.
+transformers==5.15.0
+
+# Interactive console. The API mode also uses fastapi and uvicorn, which vllm installs.
+rich==15.0.0
+prompt_toolkit==3.0.53
+nvidia-ml-py==13.610.43
+
+# Other runtime dependencies.
+accelerate==1.14.0
+pandas==3.0.5
+datasets==5.0.0
+
+# Build tools for mamba-ssm and causal-conv1d, which are built with --no-build-isolation.
+ninja
+packaging
+wheel
+setuptools
