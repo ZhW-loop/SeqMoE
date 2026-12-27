@@ -120,6 +120,8 @@ python benchmarks/e2e/fullload.py
   </picture>
 </p>
 
+<div align="center">
+
 | Model | Loaded | `NUM_SLOTS` | Cache (GiB) | Tokens/s | vs. vLLM | Hit rate |
 |:--|--:|--:|--:|--:|--:|--:|
 | **Qwen3-30B-FP8** | 25% | 1536 | 6.8 | 65 | 54% | 90% |
@@ -130,6 +132,8 @@ python benchmarks/e2e/fullload.py
 | | 35% | 1613 | 18.7 | 120 | 69% | 95% |
 | | **45%** | 2074 | 24.0 | **140** | **80%** | 97.5% |
 | | vLLM | – | – | 175 | 100% | – |
+
+</div>
 
 Throughput (decoding) and hit rates are approximate. The logs of our own runs are in
 [`SeqMoE-Eval/log`](https://huggingface.co/datasets/BaiwanWang/SeqMoE-Eval/tree/main/log).
