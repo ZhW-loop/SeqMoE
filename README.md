@@ -39,7 +39,7 @@ Requires Linux, an NVIDIA GPU, CUDA Toolkit 12.8+, Conda, and host memory for th
 ```bash
 git clone https://github.com/ZhW-loop/SeqMoE SeqMoE
 cd SeqMoE
-bash install.sh         # creates the `seqmoe` conda env with PyTorch, vLLM and SeqMoE
+bash install.sh         # creates the `seqmoe` env with PyTorch, Transformers, vLLM and SeqMoE
 conda activate seqmoe
 ```
 
