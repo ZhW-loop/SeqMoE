@@ -9,6 +9,9 @@ requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 
+[project.urls]
+Repository = "https://github.com/ZhW-loop/SeqMoE"
+
 [project.scripts]
 seqmoe = "seqmoe.cli.main:main"
 
